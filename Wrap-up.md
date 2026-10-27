@@ -1,12 +1,12 @@
 # Wrap up
 
 ## Praatje Dorien 
-Inschattingen oefening, als je zin hebt probeer het eens te maken: [opdracht](https://github.com/fdnd-task/release-candidate/blob/main/docs/feature-request.md)
+Inschattingen oefening, als je zin hebt probeer het eens te maken: [opdracht](https://github.com/fdnd-task/release-candidate/wiki/Van-offerte-naar-productie)
 
 
 ## Praatje Joost
 
-Zie [release-candidate-oplevering.md](https://github.com/fdnd-task/release-candidate/blob/main/docs/release-candidate-oplevering.md)
+Zie [Quality assurance](https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance)
 
 ## Poster maken voor de expo
 
