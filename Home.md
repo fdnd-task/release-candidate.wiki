@@ -9,7 +9,7 @@ Deze leertaak hoort bij sprint 18 Release candidate. Dit is een leertaak die je 
 
 ## Doel van deze opdracht
 
-In semester 3 heb je veel geleerd over het inzetten van workflow, tools en frameworks om een passende oplossing voor een opdrachtgever te realiseren. Het resultaat is een web applicatie op basis van data uit een bestaande API of een zelf in te richten API. Deze laatste sprint neem je als team de tijd om de puntjes op de i te zetten en jullie beste werk te leveren. Je beste werk, niet alleen qua resultaat maar ook qua proces. Je zorgt ervoor dat het eindresultaat goed op te pakken is door een volgend team, aka [quality assurance](https://github.com/fdnd-task/release-candidate/blob/main/docs/quality-assurance.md). 
+In semester 3 heb je veel geleerd over het inzetten van workflow, tools en frameworks om een passende oplossing voor een opdrachtgever te realiseren. Het resultaat is een web applicatie op basis van data uit een bestaande API of een zelf in te richten API. Deze laatste sprint neem je als team de tijd om de puntjes op de i te zetten en jullie beste werk te leveren. Je beste werk, niet alleen qua resultaat maar ook qua proces. Je zorgt ervoor dat het eindresultaat goed op te pakken is door een volgend team, aka [quality assurance](https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance). 
 
 ## Werkwijze
 
@@ -22,9 +22,9 @@ Leg focus op het planbord, het in kaart brengen en toewijzen van taken. Maak daa
 Doorloop de fasen van de DLC zoals je dat je de afgelopen anderhalf jaar hebt eigen gemaakt en documenteer al jouw bevindingen in de README en de Wiki.
 
 Deze sprint worden een aantal workshops en code/design reviews georganiseerd:
-- [Over hosting, DNS en databases](hosting-dns-databases.md)
-- [Code/design review - week 1](cd-r-week-1.md)
-- [Code/design review - week 2](cd-r-week-2.md)
+- [Code/design review - week 1](https://github.com/fdnd-task/release-candidate/wiki/Code-en-design-review-week-1)
+- [Code/design review - week 2](https://github.com/fdnd-task/release-candidate/wiki/Code-en-design-review-week-2)
+- [Wrap up](https://github.com/fdnd-task/release-candidate/wiki/Wrap-up)
 - [Release Candidate Oplevering](release-candidate-oplevering.md)
 
 
