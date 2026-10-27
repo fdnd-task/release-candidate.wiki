@@ -25,7 +25,7 @@ Deze sprint worden een aantal workshops en code/design reviews georganiseerd:
 - [Code/design review - week 1](https://github.com/fdnd-task/release-candidate/wiki/Code-en-design-review-week-1)
 - [Code/design review - week 2](https://github.com/fdnd-task/release-candidate/wiki/Code-en-design-review-week-2)
 - [Wrap up](https://github.com/fdnd-task/release-candidate/wiki/Wrap-up)
-- [Release Candidate Oplevering](release-candidate-oplevering.md)
+- [Release Candidate Oplevering](https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance)
 
 
 
