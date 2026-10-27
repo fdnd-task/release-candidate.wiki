@@ -5,7 +5,7 @@
 2. Ureninschatting x €60 is je offerte bedrag
 3. Zet de uren en het bedrag op het bord onder je naam
 
-![Card](card.png)
+<img width="848" height="988" alt="Card design" src="https://github.com/user-attachments/assets/50281a63-aace-4161-80b9-c0c3eae69d8e" />
 
 ## Stap 2: Bouwen
 Ga bouwen! 
