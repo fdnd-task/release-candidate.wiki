@@ -5,7 +5,7 @@ For the Code & Design Review of the second week we will be joined by a number of
 The reviews will be done on a team level. We will be holding 4 review rounds of 30 minutes each. After the 30 minutes 🔔 you will go to the next reviewer with your team.
 
 ## Reviewers
-
+<!--
 1. **Anneke Sinnema** - _Semantiek, Accessibility, Netwerken/solliciteren/freelancen_
 2. **Adrian Holovaty** - _Frontend JavaScript, Backend Python/Django, Interactive interfaces_
 3. **Marcel Fleuren** - _Frontend Design & Development_
@@ -17,6 +17,7 @@ The reviews will be done on a team level. We will be holding 4 review rounds of 
 9. **Stefan Barac** - _Accessibility, Usabiity, Service Design_
 10. **Marc Stalfoort** - _Html semantics, Accessibility_
 11. **Dave Bitter** - _JS frameworks, Component-based bouwen, Full stack_
+-->
 
 ## Preperations
 This time we will be reviewing the entire repo on a 'junior developer' level. To get the most out of the reviews we expect a number of things to be prepared before friday:
