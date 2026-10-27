@@ -42,7 +42,7 @@ Een goede documentatie is cruciaal voor de overdraagbaarheid van het project. Co
 
 Dit is de about section in Github:
 
-![About section](about-section.png)
+<img width="600" height="604" alt="" src="https://github.com/user-attachments/assets/984a20d0-4e58-447f-87bc-85c7bc1f03b5" />
 
    - Zorg voor een korte beschrijving van het project.
    - Zorg voor een link naar de live site.
