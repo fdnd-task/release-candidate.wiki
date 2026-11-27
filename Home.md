@@ -21,9 +21,14 @@ Leg focus op het planbord, het in kaart brengen en toewijzen van taken. Maak daa
 
 Doorloop de fasen van de DLC zoals je dat je de afgelopen anderhalf jaar hebt eigen gemaakt en documenteer al jouw bevindingen in de README en de Wiki.
 
-Deze sprint worden een aantal workshops en code/design reviews georganiseerd:
+Deze sprint kunnen jullie zelf kiezen welke workshops jullie willen gaan volgen, er zal een lijst komen waar op gestemd kan worden:
+- [Sprint planning](https://github.com/fdnd-task/release-candidate/wiki/Sprint-planning)
+- Workshop 2
 - [Code/design review - week 1](https://github.com/fdnd-task/release-candidate/wiki/Code-en-design-review-week-1)
+- Workshop 2
+- Workshop 3
 - [Code/design review - week 2](https://github.com/fdnd-task/release-candidate/wiki/Code-en-design-review-week-2)
+- Workshop 4
 - [Wrap up](https://github.com/fdnd-task/release-candidate/wiki/Wrap-up)
 - [Release Candidate Oplevering](https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance)
 
