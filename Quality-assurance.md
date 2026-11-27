@@ -1,6 +1,6 @@
 # Quality assurance
 
-Tijdens deze sprint zorgen jullie ervoor dat de repository van jullie project op FDND Agency overzichtelijk, compleet en overdraagbaar is. Een nieuw team kan dan in de volgende fase het project probleemloos oppakken.
+Tijdens deze sprint zorgen jullie ervoor dat de repository van jullie project op FDND Agency overzichtelijk, compleet en overdraagbaar is. Een nieuw team kan dan in de volgende fase het project moeiteloos oppakken.
 
 1. [Workflow](#workflow)
 2. [Documentatie](#documentatie)
@@ -53,8 +53,7 @@ Dit is de about section in Github:
 - Installatie-instructies.
 - Gebruikershandleiding.
 - Link naar de live versie (indien beschikbaar).
-- Voeg een changelog toe waarin alle belangrijke wijzigingen worden vermeld.
-- Voeg links naar gerelateerde documentatie (bijv. `CONTRIBUTING.md`, `HANDOVER.md` en technische documentatie) toe aan de taken waar nodig.
+- Voeg links naar gerelateerde documentatie (bijv. `CONTRIBUTING.md`, `HANDOVER.md` en technische documentatie) toe 
 - **Teamleden:** Voeg de namen van de huidige teamleden en hun rol toe, en link naar de GitHub profiles van de teamleden ⚠️ 
 
 ### CONTRIBUTING.md
@@ -68,9 +67,12 @@ Check of `CONTRIBUTING.md` up to date is en de onderstaande richtlijnen bevat:
 ### HANDOVER.md
 Schrijf een korte samenvatting in de repository (bijv. `HANDOVER.md`) waarin jullie het project introduceren aan de volgende groep:
 - Wat is de huidige status van het project?
+- Wat is de scope van dit project?
 - Wat zijn de belangrijkste features die al werken?
 - Wat zijn de grootste aandachtspunten of uitdagingen?
 - Wat wordt aangeraden als eerste stap voor het volgende team?
+- Wat is de prioritering van de opdrachtgever?
+- Gemaakte afspraken met de opdrachtgever?
 
 ### Technische documentatie
 Voeg een aparte map `docs/` toe voor technische documentatie:
@@ -79,31 +81,21 @@ Voeg een aparte map `docs/` toe voor technische documentatie:
 - Beschrijving van belangrijke componenten en hoe ze werken.
 - Configuratie van het CMS: Welke contenttypes zijn er, hoe zijn ze ingesteld, en hoe werkt de koppeling met de front-end?
 - Eventuele API-documentatie als er externe API’s worden gebruikt.
-- Zorg voor een goede example.env en draag bestaande variables over via een bericht aan Joost
+- Zorg voor een goede example.env en draag bestaande variables over via een bericht aan Joost (dit is essenstieel!)
 
 ## CODE/DESIGN
 
 ### Code kwaliteit:
-- Zorg dat de code voldoet aan de afgesproken code conventies.
+- Zorg dat de code voldoet aan de afgesproken [code conventies](https://docs.fdnd.nl/conventies.html).
 - Verwijder overbodige of ongebruikte code.
 - Optimaliseer de code waar mogelijk (bijv. DRY).
 - Verwijder ongebruikte bestanden en mappen uit de repository.
 - Controleer op testbestanden, tijdelijke bestanden (zoals `.DS_Store` of `node_modules`, als ze per ongeluk zijn gepusht) en verwijder deze.
 - Controleer of alle bestanden en mappen logisch geordend zijn en duidelijke namen hebben.
 
-### Responsiveness:
-Controleer of de toepassing goed werkt op verschillende schermformaten (mobiel, tablet, desktop). Pas eventuele inconsistenties in het design aan.
-
-### Toegankelijkheid (a11y):
-- Controleer of de toepassing voldoet aan WCAG-richtlijnen.
-- Test de toepassing met een screenreader en zorg dat alle interactieve elementen toegankelijk zijn.
-- Controleer of je goed rekening houd met preferences van de gebruiker.
-
-### Performance optimalisatie:
-Controleer op laadtijden en optimaliseer afbeeldingen en assets. Test de toepassing met tools zoals Lighthouse om performance en toegankelijkheid te verbeteren.
-
-### Progressive Enhancement
-Controleer op verouderde browsers en browserversies. Test met verouderde devices (bijvoorbeeld uit het device lab).
+### RAPPE principes
+- Controleer of de toepassing voldoet aan de RAPPE principes.
+- Doe alle testen die jullie zijn aangeleerd en verwerk de resultaten daarvan (of zet ze in issues voor een volgend team)
 
 ### Complexe interacties:
 - Zorg dat interactieve elementen (bijv. formulieren, animaties, drag-and-drop functionaliteit) intuïtief en foutloos werken.
@@ -114,6 +106,7 @@ Controleer op verouderde browsers en browserversies. Test met verouderde devices
 - Controleer of alle componenten consistent zijn qua stijl en gedrag.
 - Zorg dat het kleurgebruik, typografie en spacing overeenkomen met het ontwerp.
 - Check of CSS states in de huisstijl zijn vormgegeven (bijv. focus-visible)
+- Zorg ervoor dat het Figma bestand in de repo of naar Joost is gestuurd, zodat een volgend team daar mee verder kan
 
 ### Versiebeheer van assets:
 Zorg dat alle afbeeldingen, iconen en andere assets goed georganiseerd zijn in de repository. Verwijder ongebruikte assets.
@@ -125,4 +118,4 @@ Zorg dat er duidelijke feedback is voor gebruikers als er interactie is met de w
 Zorg dat de code en structuur begrijpelijk zijn voor een nieuwe ontwikkelaar. Voeg inline comments toe waar nodig om complexe logica uit te leggen.
 
 ### Betekenisvolle content:
-Verwijder alle dummy content en zorg voor betekenivolle content waar nodig (content first!) Controleer alle interface copy (labels, buttons, links etc)
+Verwijder alle dummy content en zorg voor betekenisvolle content waar nodig (content first!) Controleer alle interface copy (labels, buttons, links etc)
