@@ -40,10 +40,9 @@ Deze sprint kunnen jullie zelf kiezen welke workshops jullie willen gaan volgen,
 Focus sprint 18 - De focus van deze sprint ligt op het ontwerpen en ontwikkelen van een complexe gebruiksvriendelijke interactieve toepassing voor het web
 
 Deze opdracht is done als:
-- [ ] je hebt gewerkt volgens de verschillende fases van de development-lifecycle
 - [ ] jouw werk navolgbaar is gedocumenteerd in issues, commits en pull-requests
 - [ ] jouw werk overdraagbaar is door middel van heldere documentatie in o.a. CONTRIBUTING.md en README.md
 - [ ] je een complexe, gebruiksvriendelijke en interactieve webapplicatie hebt ontworpen en ontwikkeld
-- [ ] de site een onderbouwde oplossing een voor de design challenge van een opdrachtgever biedt
+- [ ] de site een onderbouwde oplossing voor de design challenge van een opdrachtgever biedt
 - [ ] de site op Github staat en een live url heeft
 - [ ] de site _release candidate_ waardig is
