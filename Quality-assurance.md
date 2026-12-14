@@ -1,6 +1,6 @@
 # Quality assurance
 
-Tijdens deze sprint zorgen jullie ervoor dat de repository van jullie project op FDND Agency overzichtelijk, compleet en overdraagbaar is. Een nieuw team kan dan in de volgende fase het project moeiteloos oppakken.
+Tijdens deze sprint zorgen jullie ervoor dat de repository van jullie project op FDND Agency overzichtelijk, compleet en overdraagbaar is. Een nieuw team kan in de volgende fase het project moeiteloos oppakken.
 
 1. [Workflow](#workflow)
 2. [Documentatie](#documentatie)
