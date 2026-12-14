@@ -1,6 +1,7 @@
 # Workshops
 
 [Instructies](https://github.com/fdnd-task/release-candidate/wiki)
+[Quality Assurance](https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance)
 
 1. [Sprint planning](https://github.com/fdnd-task/release-candidate/wiki/Sprint-planning)
 2. Workshop 1
