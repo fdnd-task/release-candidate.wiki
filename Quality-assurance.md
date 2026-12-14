@@ -17,13 +17,14 @@ M.a.w. er staan geen taken meer open na deze sprint ⚠️
 ### Branch management
 - Zorg dat alle relevante branches worden samengevoegd in de dev branch. 
 - Verwijder oude, ongebruikte branches om de repository schoon te houden. Alleen de main en dev blijven staan (dit zijn zogenaamde evergreen branches)
+- [Tag je spike branches](https://docs.github.com/en/desktop/managing-commits/managing-tags-in-github-desktop). ❗️ Gooi de branch nog niet weg, is handig voor tijdens het assessment.
  
 ### Code reviews
 - Voer een laatste teamcode-review uit om consistentie, leesbaarheid en kwaliteit te waarborgen.
-- Documenteer eventuele uitzonderingen of keuzes in de codebase.
+- Documenteer eventuele uitzonderingen of keuzes in de `CONTRIBUTING.md`.
 
 ### Code structuur
-- Zorg ervoor dat je een uniforme manier van het structureren van je code gebruikt (denk aan components)
+- Check of de atomic design structuur goed gehandhaafd is, maak issues waar dat nog niet gedaan is en fix die deze sprint. Aan het eind is het zo netjes mogelijk. 
 
 ### Deployment
 Zorg dat de toepassing live staat op een platform zoals Netlify, Vercel, of een eigen server (FDND Netlify). Test de live versie grondig en zorg dat deze overeenkomt met de verwachtingen van de opdrachtgever.
@@ -55,6 +56,7 @@ Dit is de about section in Github:
 - Link naar de live versie (indien beschikbaar).
 - Voeg links naar gerelateerde documentatie (bijv. `CONTRIBUTING.md`, `HANDOVER.md` en technische documentatie) toe 
 - **Teamleden:** Voeg de namen van de huidige teamleden en hun rol toe, en link naar de GitHub profiles van de teamleden ⚠️ 
+- En wat je zelf belangrijk acht om in de `README.md` op te nemen.
 
 ### CONTRIBUTING.md
 Check of `CONTRIBUTING.md` up to date is en de onderstaande richtlijnen bevat:
@@ -63,9 +65,10 @@ Check of `CONTRIBUTING.md` up to date is en de onderstaande richtlijnen bevat:
 - Hoe worden pull requests aangemaakt en gereviewd.
 - Code conventies
 - Definitions of ready & done
+- En de afspraken die jullie hebben gemaakt rondom het werken aan dit project
 
 ### HANDOVER.md
-Schrijf een korte samenvatting in de repository (bijv. `HANDOVER.md`) waarin jullie het project introduceren aan de volgende groep:
+Schrijf een korte samenvatting in de repository genaamd `HANDOVER.md`. Hierin introduceren jullie het project aan de volgende groep:
 - Wat is de huidige status van het project?
 - Wat is de scope van dit project?
 - Wat zijn de belangrijkste features die al werken?
@@ -81,7 +84,7 @@ Voeg een aparte map `docs/` toe voor technische documentatie:
 - Beschrijving van belangrijke componenten en hoe ze werken.
 - Configuratie van het CMS: Welke contenttypes zijn er, hoe zijn ze ingesteld, en hoe werkt de koppeling met de front-end?
 - Eventuele API-documentatie als er externe API’s worden gebruikt.
-- Zorg voor een goede example.env en draag bestaande variables over via een bericht aan Joost (dit is essenstieel!)
+- ❗️ Zorg voor een goede example.env en draag bestaande variables over via een bericht aan Joost (dit is essenstieel!) ❗️
 
 ## CODE/DESIGN
 
@@ -109,13 +112,13 @@ Voeg een aparte map `docs/` toe voor technische documentatie:
 - Zorg ervoor dat het Figma bestand in de repo of naar Joost is gestuurd, zodat een volgend team daar mee verder kan
 
 ### Versiebeheer van assets:
-Zorg dat alle afbeeldingen, iconen en andere assets goed georganiseerd zijn in de repository. Verwijder ongebruikte assets.
+Zorg dat alle afbeeldingen, iconen en andere assets goed georganiseerd zijn in de repository. Verwijder ongebruikte assets. Let ook op naamgeving, niet DezeAfbeelding.jpg of Bliep.png of 23093278screenshot.svg. Gebruik ook voor je assets duidelijke namen zodat een volgende developer vanuit de naam kan afleiden wat er ongeveer op een afbeelding staat. Geen spaties in je assets, maar hyphens -!!
 
 ### Feedback aan de gebruiker:
 Zorg dat er duidelijke feedback is voor gebruikers als er interactie is met de website (bijv. bij filteren of posten van content).
 
 ### Overdraagbaarheid:
-Zorg dat de code en structuur begrijpelijk zijn voor een nieuwe ontwikkelaar. Voeg inline comments toe waar nodig om complexe logica uit te leggen.
+Zorg dat de code en structuur begrijpelijk zijn voor een nieuwe ontwikkelaar. Voeg inline comments toe waar nodig om complexe logica uit te leggen. Verwijder console.logs.
 
 ### Betekenisvolle content:
 Verwijder alle dummy content en zorg voor betekenisvolle content waar nodig (content first!) Controleer alle interface copy (labels, buttons, links etc)
