@@ -17,9 +17,7 @@ Je werkt vanuit (gedocumenteerde) conventies, principes en code afspraken aan co
 
 Je werkt met branches en pull request requirements per component. Een component is pas _release candidate_ waardig als het uitvoerig getest is, denk aan usability, a11y, performance en responsiveness.
 
-Leg focus op het planbord, het in kaart brengen en toewijzen van taken. Maak daarbij afspraken over het reviewen van code. Je controleert elkaars code in het pull request, een ander teamlid moet jouw code reviewen op code conventies, a11y, PE, performance en responsiveness…
-
-Doorloop de fasen van de DLC zoals je dat je de afgelopen anderhalf jaar hebt eigen gemaakt en documenteer al jouw bevindingen in de README en de Wiki.
+Leg focus op het planbord, het in kaart brengen en toewijzen van taken. Maak daarbij afspraken over het reviewen van code. Je controleert elkaars code in het pull request, een ander teamlid moet jouw code reviewen op code conventies, code structuur (atomic design), a11y, PE, performance en responsiveness (RAPPE principes)…
 
 Deze sprint kunnen jullie zelf kiezen welke workshops jullie willen gaan volgen, er zal een lijst komen waar op gestemd kan worden:
 - [Sprint planning](https://github.com/fdnd-task/release-candidate/wiki/Sprint-planning)
@@ -33,15 +31,13 @@ Deze sprint kunnen jullie zelf kiezen welke workshops jullie willen gaan volgen,
 - [Wrap up](https://github.com/fdnd-task/release-candidate/wiki/Wrap-up)
 - [Release Candidate Oplevering](https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance)
 
-
-
 ## Criteria
 
-Focus sprint 18 - De focus van deze sprint ligt op het ontwerpen en ontwikkelen van een complexe gebruiksvriendelijke interactieve toepassing voor het web
+Focus sprint 18 - De focus van deze sprint ligt op het ontwerpen, ontwikkelen en opleveren van een complexe gebruiksvriendelijke interactieve toepassing voor het web.
 
 Deze opdracht is done als:
 - [ ] jouw werk navolgbaar is gedocumenteerd in issues, commits en pull-requests
-- [ ] jouw werk overdraagbaar is door middel van heldere documentatie in o.a. CONTRIBUTING.md en README.md
+- [ ] jouw werk overdraagbaar is door middel van heldere documentatie in o.a. CONTRIBUTING.md, HANDOVER.md en README.md
 - [ ] je een complexe, gebruiksvriendelijke en interactieve webapplicatie hebt ontworpen en ontwikkeld
 - [ ] de site een onderbouwde oplossing voor de design challenge van een opdrachtgever biedt
 - [ ] de site op Github staat en een live url heeft
