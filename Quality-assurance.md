@@ -108,8 +108,8 @@ Voeg een aparte map `docs/` toe voor technische documentatie:
 ### Design consistentie:
 - Controleer of alle componenten consistent zijn qua stijl en gedrag.
 - Zorg dat het kleurgebruik, typografie en spacing overeenkomen met het ontwerp.
-- Check of CSS states in de huisstijl zijn vormgegeven (bijv. focus-visible)
-- Zorg ervoor dat het Figma bestand in de repo of naar Joost is gestuurd, zodat een volgend team daar mee verder kan
+- Check of CSS states in de huisstijl zijn vormgegeven (bijv. focus-visible).
+- Zorg ervoor dat het Figma bestand in de repo staat of naar Joost is gestuurd, zodat een volgend team daar mee verder kan.
 
 ### Versiebeheer van assets:
 Zorg dat alle afbeeldingen, iconen en andere assets goed georganiseerd zijn in de repository. Verwijder ongebruikte assets. Let ook op naamgeving, niet DezeAfbeelding.jpg of Bliep.png of 23093278screenshot.svg. Gebruik ook voor je assets duidelijke namen zodat een volgende developer vanuit de naam kan afleiden wat er ongeveer op een afbeelding staat. Geen spaties in je assets, maar hyphens -!!
